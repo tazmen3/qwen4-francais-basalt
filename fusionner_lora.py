@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fusionne un ou plusieurs LoRA (GGUF) dans une copie d'un modèle Qwen4 .basalt en NVFP4 (Basalt 0.11).
+"""Fusionne un ou plusieurs LoRA (GGUF) dans une copie d'un modèle Qwen4 .basalt en NVFP4 (Basalt 0.11 et 0.12).
 
     python3 fusionner_lora.py SOURCE.basalt LORA.gguf[,LORA2.gguf] SORTIE.basalt [--echelle 1.0]
 
